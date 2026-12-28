@@ -1,0 +1,85 @@
+WORKORA TASK KIT
+Data Science - Task 5 of 7: Course Recommendations with Collaborative Filtering
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will build a course recommender from made-up star ratings: a
+learner-by-course table, cosine similarity between courses, and a function
+that suggests five new courses. Then you will test it by hiding one liked
+course for each of 50 learners, compare its hit rate with suggesting the
+most popular courses, and plan for brand-new learners.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-recommender-guide.pdf
+    The ratings table and its gaps, cosine similarity worked by hand, from
+    similar courses to suggestions, a fair test with hidden courses, the
+    results to expect, new learners, and common problems.
+- 2-recommender-starter.ipynb
+    A Python notebook that builds the ratings table and sets up the hiding
+    test. The similarity, the recommend function, the baseline count and
+    your explanations are left for you, with a check cell.
+- ds_course_ratings_v1.csv
+    The data: 4,804 made-up ratings (1 to 5 stars) of 40 online courses by
+    400 learners.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-recommender-guide.pdf, especially the worked cosine similarity
+    example.
+2.  Open 2-recommender-starter.ipynb in Colab, upload
+    ds_course_ratings_v1.csv, then Runtime, Run all.
+3.  Work out the share of empty cells and the similarity between courses.
+4.  Complete recommend() and try it on a few learners.
+5.  Run the hiding test, count the hits for the popular baseline, and
+    compare.
+6.  Write how you would handle a brand-new learner, run the check cell, then
+    share the notebook.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook or GitHub repository link with your code, example
+  suggestions and hit rate.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Empty cells were never treated as low ratings.
+[ ] The hit rate was measured with the hidden ratings removed.
+[ ] Both hit rates are given as numbers out of 50.
+[ ] The link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    (and the data file, if any).
+- pandas: reshaping and pivot tables
+    https://pandas.pydata.org/docs/user_guide/reshaping.html
+    pivot and pivot_table: from one row per rating to a learner-by-course
+    table.
+- scikit-learn: cosine_similarity
+    https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.cosine_similarity.html
+    The function that compares every pair of rows; turn the table so the
+    courses are rows.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person or
+  business and is for learning only.
+- The notebook runs in Google Colab or Jupyter. In Colab: Upload notebook
+  (on the start page, or File, then Upload notebook); open the Files panel
+  (the folder in the left-hand bar), add the data file, and only then choose
+  Runtime, Run all.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
